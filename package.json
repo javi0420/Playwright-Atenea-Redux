@@ -1,0 +1,22 @@
+{
+  "name": "playwright-atenea-redux",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/javi0420/Playwright-Atenea-Redux.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/javi0420/Playwright-Atenea-Redux/issues"
+  },
+  "homepage": "https://github.com/javi0420/Playwright-Atenea-Redux#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.1"
+  }
+}
